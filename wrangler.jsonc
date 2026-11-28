@@ -11,7 +11,7 @@
 	},
 	"routes": [
 		{
-			"pattern": "can.apexlinks.org",
+			"pattern": "can.red9.me",
 			"custom_domain": true
 		}
 	],
